@@ -1,5 +1,8 @@
-# articulo-tendencias-tic-2026
+# Articulo-Tendencias-TIC-2026
 Analisis sobre las tendencias de la educación híbrida:retos , oportunidades y estrategias para combinar el aprendizaje presencial y remoto en la educación actual.
+
+<img width="540" height="300" alt="images" src="https://github.com/user-attachments/assets/2d60daa2-9a05-4ff1-9778-e7b7bde3ea98" />
+
 # Transformación Educativa Mediante Ecosistemas Digitales: Un Análisis Crítico de las Nuevas Tendencias TIC
 
 **Grupo:** [kroma tech]  
@@ -18,8 +21,10 @@ La transformación digital contemporánea ha reconfigurado los paradigmas pedag�
 ---
 
 ## 2. Introducción y Contextualización
+
 En la sociedad digital, el acceso al conocimiento ya no está restringido a las coordenadas espacio-temporales del aula física. La consolidación de redes de alta velocidad, dispositivos móviles inteligentes y plataformas en la nube ha impulsado modelos educativos que combinan la presencialidad con experiencias virtuales síncronas y asíncronas. Comprender estas dinámicas es fundamental para garantizar procesos formativos pertinentes, inclusivos y alineados con las demandas del siglo XXI.
 En Contexto el acelerado avance de las Tecnologías de la Información y la Comunicación (TIC) en la última década impulsado por la masificación de dispositivos móviles, el acceso a redes de alta velocidad y la integración de la inteligencia artificial ha transformado la estructura de la sociedad digital contemporánea. En el ámbito educativo, las instituciones se enfrentan a una población estudiantil hiperconectada que demanda flexibilidad espacial y temporal, dejando atrás el modelo tradicional centrado exclusivamente en el aula física. En este escenario, la convergencia entre la *educación híbrida* surge como respuesta directa a la necesidad de garantizar la continuidad académica, personalizar los ritmos de estudio y preparar a los ciudadanos para entornos laborales y sociales cada vez más digitalizados.
+
 ---
 ## 3. Desarrollo Temático
 
@@ -29,6 +34,8 @@ A diferencia del *blended learning* convencional, la educación híbrida actual 
 * **Sincronía y flexibilidad:** Permite que el estudiante elija entre asistir de forma presencial, conectarse en directo mediante videoconferencia interactiva o acceder a los recursos de manera asíncrona sin perder continuidad curricular.
 * **Redistribución pedagógica:** El entorno virtual se optimiza para el consumo de contenidos teóricos, la curaduría de información y el trabajo autónomo, reservando el encuentro presencial para el debate crítico, el aprendizaje basado en proyectos y la interacción socioafectiva.
 * **Aulas inteligentes e inmersivas:** Incorporación de pizarras interactivas conectadas a la nube, sistemas de audio/video con seguimiento automático y laboratorios remotos apoyados en **Realidad Extendida (XR)** para prácticas experimentales a distancia.
+
+<img width="450" height="234" alt="Ingrid-49" src="https://github.com/user-attachments/assets/e11c770c-8f88-4f33-a0e6-1f0cc3274d99" />
 
 ## 3.2. Aprendizaje Móvil (*Mobile Learning*) y Microaprendizaje
 La ubiquidad de los teléfonos inteligentes y dispositivos vestibles (*wearables*) ha convertido al bolsillo del estudiante en un nodo permanente de acceso educativo:
